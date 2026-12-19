@@ -1,4 +1,4 @@
-# Olá 👋, eu sou o Marcelo
+# Fala devs👋, eu sou o Marcelo
 
 **Desenvolvedor Backend | Node.js · Express · MySQL** · Fortaleza, CE, Brasil
 

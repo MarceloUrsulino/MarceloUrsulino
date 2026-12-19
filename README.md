@@ -5,7 +5,7 @@
 Estudante de ADS · Fortaleza, CE, Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marceloursulino)
-![Aberto a oportunidades](https://img.shields.io/badge/ABERTO_A_OPORTUNIDADES-2EA44F?style=for-the-badge)
+
 
 ---
 
